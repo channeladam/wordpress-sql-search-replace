@@ -1,0 +1,20 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Other
+/tests/data/output-simple.sql
+/tests/data/data-to-migrate.sql
+/tests/data/data-to-migrate-2.sql
+/tests/data/staging-to-import.sql
+/tests/data/staging-to-import-2.sql
+/tests/data/all-data-to-migrate.sql
+/tests/data/staging-all-to-import.sql
+/tests/data/output-nested.sql

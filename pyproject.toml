@@ -1,0 +1,20 @@
+[project]
+name = "wordpress-sql-search-replace"
+version = "0.1.0"
+description = "Wordpress SQL search and replace (and handling PHP Serialized data)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "phpserialize>=1.3",
+    "pytest>=8.4.2",
+]
+
+[project.scripts]
+wordpress-sql-search-replace = "wordpress_sql_search_replace:main"
+
+[build-system]
+requires = ["uv_build>=0.8.22,<0.9.0"]
+build-backend = "uv_build"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
