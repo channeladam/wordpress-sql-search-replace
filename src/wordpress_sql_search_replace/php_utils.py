@@ -24,7 +24,7 @@ class PHPUtils:
 
     @staticmethod
     def is_instance_of_php_object(obj: object) -> bool:
-        isinstance(obj, phpserialize.phpobject)
+        return isinstance(obj, phpserialize.phpobject)
 
     @staticmethod
     def deserialize_php_serialized_data(serialized_data):
