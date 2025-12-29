@@ -34,10 +34,12 @@ Step 1 - Database Row Data Detection:
 
 Step 2 - Replace text within each column:
 1. If the column value follows the format of PHP Serialization data:
-  - deserialize the data - using the phpserialize library. Note: the deserialized data may contain other serialized data that you will need to repeatedly deserialize.
+  - deserialize the data - using the phpserialize library.
+    - Note: the deserialized data may directly contain other serialized data that you will need to repeatedly deserialize.
+    - Note: the deserialized data may directly contain other mark up/down language data that then contains nested serialized data that needs to be deserialized.
   - replace the old value with the new value.
   - re-serialize the data - using the phpserialize library.
-  - NOTE: Serializing with the phpserialize library will automatically handle updating the string lengths.
+  - NOTE: Serializing with the phpserialize library will automatically handle updating the string lengths. 
 2. Else if the column value does not follow the format of PHP Serialization data:
   - replace the old value with the new value.
 

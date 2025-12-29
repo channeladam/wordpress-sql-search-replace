@@ -5,24 +5,16 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="fbd1b666-5220-4668-be15-31a936190ab7" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.python-version" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.windsurf/rules/use-specification-rule.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/AGENTS.MD" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/migrate_data.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pyproject.toml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/specs/spec.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test-data/data-to-migrate.sql" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test-data/expected-output-simple.sql" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test-data/input-simple.sql" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/uv.lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="1117" />
+    <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
   </component>
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
@@ -33,6 +25,26 @@
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "history": [
+    {
+      "state": "OPEN"
+    }
+  ],
+  "lastFilter": {
+    "state": "OPEN"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/channeladam/wordpress-sql-search-replace.git&quot;,
+    &quot;accountId&quot;: &quot;2b8e7397-e21c-4332-8ace-28735bdf3030&quot;
+  }
+}</component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 5
@@ -46,22 +58,37 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python tests.Python tests for tests.test_replacing_data.test_4_dataset.executor": "Run",
+    "Python tests.Python tests for tests.test_replacing_data.test_nested_2_dataset.executor": "Run",
+    "Python tests.Python tests for tests.test_replacing_data.test_nested_dataset.executor": "Run",
+    "Python tests.Python tests for tests.test_replacing_data.test_simple_dataset.executor": "Run",
     "Python tests.Python tests in test_migrate_data.py.executor": "Run",
     "Python tests.Python tests in test_replacing_data.py.executor": "Run",
     "Python tests.pytest for tests.test_migrate_data.test_simple_dataset.executor": "Debug",
+    "Python tests.pytest in test_replacing_data.py.executor": "Run",
     "Python tests.pytest in tests.executor": "Run",
     "Python.__init__.executor": "Debug",
-    "Python.src.wordpress_sql_search_replace.executor": "Debug",
+    "Python.src.wordpress_sql_search_replace.executor": "Run",
     "Python.test_migrate_data.executor": "Run",
     "Python.test_replacing_data.executor": "Run",
     "Python.wordpress_sql_search_replace.executor": "Run",
+    "RunOnceActivity.MCP Project settings loaded": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "ai.playground.ignore.import.keys.banner.in.settings": "true",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
     "git-widget-placeholder": "main",
     "junie.onboarding.icon.badge.shown": "true",
-    "last_opened_file_path": "/home/adam/code/channeladam/github/wordpress-sql-search-replace/test-data",
-    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyIntegratedToolsModulesConfigurable",
-    "to.speed.mode.migration.done": "true"
+    "last_opened_file_path": "/home/adam/code/channeladam/github/wordpress-sql-search-replace/tests/test_replacing_data.py",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
   },
   "keyToStringList": {
     "GitStage.ChangesTree.GroupingKeys": [
@@ -83,7 +110,7 @@
       <recent name="$PROJECT_DIR$/modules" />
     </key>
   </component>
-  <component name="RunManager" selected="Python tests.Python tests in test_replacing_data.py">
+  <component name="RunManager" selected="Python tests.pytest in test_replacing_data.py">
     <configuration name="src.wordpress_sql_search_replace" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
       <module name="wordpress-sql-search-replace" />
       <option name="ENV_FILES" value="" />
@@ -98,8 +125,10 @@
       <option name="IS_MODULE_SDK" value="false" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
       <option name="SCRIPT_NAME" value="src.wordpress_sql_search_replace" />
-      <option name="PARAMETERS" value="./test-data/input-nested.sql test.channeladam.com.au staging.channeladam.com.au ./test-data/output-nested.sql" />
+      <option name="PARAMETERS" value="./tests/data/input-nested.sql test.channeladam.com.au staging.channeladam.com.au ./tests/data/output-nested.sql" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
       <option name="MODULE_MODE" value="true" />
@@ -107,39 +136,7 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="Python tests in test_replacing_data.py" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
-      <module name="wordpress-sql-search-replace" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
-      <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="_new_additionalArguments" value="&quot;&quot;" />
-      <option name="_new_target" value="&quot;$PROJECT_DIR$/tests/test_replacing_data.py&quot;" />
-      <option name="_new_targetType" value="&quot;PATH&quot;" />
-      <method v="2" />
-    </configuration>
-    <configuration name="pytest for tests.test_replacing_data.test_simple_dataset" type="tests" factoryName="py.test" temporary="true" nameIsGenerated="true">
-      <module name="wordpress-sql-search-replace" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
-      <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="_new_keywords" value="&quot;&quot;" />
-      <option name="_new_parameters" value="&quot;&quot;" />
-      <option name="_new_additionalArguments" value="&quot;&quot;" />
-      <option name="_new_target" value="&quot;tests.test_replacing_data.test_simple_dataset&quot;" />
-      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
-      <method v="2" />
-    </configuration>
-    <configuration name="pytest in tests" type="tests" factoryName="py.test" temporary="true" nameIsGenerated="true">
+    <configuration name="pytest in test_replacing_data.py" type="tests" factoryName="py.test" temporary="true" nameIsGenerated="true">
       <module name="wordpress-sql-search-replace" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -149,31 +146,30 @@
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
       <option name="_new_keywords" value="&quot;&quot;" />
       <option name="_new_parameters" value="&quot;&quot;" />
       <option name="_new_additionalArguments" value="&quot;&quot;" />
-      <option name="_new_target" value="&quot;$PROJECT_DIR$/tests&quot;" />
+      <option name="_new_target" value="&quot;$PROJECT_DIR$/tests/test_replacing_data.py&quot;" />
       <option name="_new_targetType" value="&quot;PATH&quot;" />
       <method v="2" />
     </configuration>
     <list>
       <item itemvalue="Python.src.wordpress_sql_search_replace" />
-      <item itemvalue="Python tests.Python tests in test_replacing_data.py" />
-      <item itemvalue="Python tests.pytest for tests.test_replacing_data.test_simple_dataset" />
-      <item itemvalue="Python tests.pytest in tests" />
+      <item itemvalue="Python tests.pytest in test_replacing_data.py" />
     </list>
     <recent_temporary>
       <list>
-        <item itemvalue="Python tests.Python tests in test_replacing_data.py" />
-        <item itemvalue="Python tests.pytest for tests.test_replacing_data.test_simple_dataset" />
-        <item itemvalue="Python tests.pytest in tests" />
+        <item itemvalue="Python tests.pytest in test_replacing_data.py" />
       </list>
     </recent_temporary>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-python-sdk-b3d66beaba9a-c6efb3732140-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-252.26199.168" />
+        <option value="bundled-js-predefined-d6986cc7102b-9b0f141eb926-JavaScript-PY-253.29346.142" />
+        <option value="bundled-python-sdk-f2b7a9f6281b-6e1f45a539f7-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-253.29346.142" />
       </set>
     </attachedChunks>
   </component>
@@ -184,10 +180,55 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1759304606268</updated>
+      <workItem from="1767012545162" duration="39000" />
+      <workItem from="1767012604852" duration="79000" />
+      <workItem from="1767012705399" duration="3136000" />
+      <workItem from="1767015860915" duration="13000" />
+      <workItem from="1767015890095" duration="1014000" />
+      <workItem from="1767016915599" duration="1679000" />
     </task>
+    <task id="LOCAL-00001" summary="Initial commit.">
+      <option name="closed" value="true" />
+      <created>1759438231357</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1759438231357</updated>
+    </task>
+    <task id="LOCAL-00002" summary="Fix: missing return in is_instance_of_php_object method">
+      <option name="closed" value="true" />
+      <created>1767016726924</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1767016726924</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
   <component name="VcsManagerConfiguration">
-    <option name="LAST_COMMIT_MESSAGE" value="" />
+    <MESSAGE value="Initial commit." />
+    <MESSAGE value="Fix: missing return in is_instance_of_php_object method" />
+    <option name="LAST_COMMIT_MESSAGE" value="Fix: missing return in is_instance_of_php_object method" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/wordpress_sql_search_replace$pytest_in_tests.coverage" NAME="pytest in tests Coverage Results" MODIFIED="1767013518712" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/tests" />
+    <SUITE FILE_PATH="coverage/wordpress_sql_search_replace$.coverage" NAME=" Coverage Results" MODIFIED="1767016773710" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/wordpress_sql_search_replace$pytest_in_test_replacing_data_py.coverage" NAME="pytest in test_replacing_data.py Coverage Results" MODIFIED="1767019685086" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/tests" />
+    <SUITE FILE_PATH="coverage/wordpress_sql_search_replace$src_wordpress_sql_search_replace.coverage" NAME="src.wordpress_sql_search_replace Coverage Results" MODIFIED="1767016443131" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
   </component>
 </project>

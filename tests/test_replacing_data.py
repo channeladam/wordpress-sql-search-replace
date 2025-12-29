@@ -23,6 +23,8 @@ def __run_replacement_test(input_filename: str, expected_filename: str) -> None:
 
     expected = expected_path.read_text(encoding="utf-8")
 
+    # print(f"**** Result: {result}")
+
     if result != expected:
         diff = "\n".join(
             difflib.unified_diff(
@@ -40,6 +42,8 @@ def __run_replacement_test(input_filename: str, expected_filename: str) -> None:
 def test_simple_dataset():
     __run_replacement_test("input-simple.sql", "expected-output-simple.sql")
 
-
 def test_nested_dataset():
     __run_replacement_test("input-nested.sql", "expected-output-nested.sql")
+
+def test_nested_2_dataset():
+    __run_replacement_test("input-nested-2.sql", "expected-output-nested-2.sql")

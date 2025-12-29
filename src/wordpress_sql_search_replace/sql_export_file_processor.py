@@ -97,7 +97,66 @@ def __search_replace_in_php_serialized_data(serialized_data, search, replace):
 
     data = PHPUtils.deserialize_php_serialized_data(serialized_data)
     if data is None:
-        return None
+        def _repair_serialized_string_tokens(text: str) -> str:
+            token_re = re.compile(r's:(\d+):"')
+            i = 0
+            out = []
+            while i < len(text):
+                m = token_re.search(text, i)
+                if not m:
+                    out.append(text[i:])
+                    break
+
+                out.append(text[i:m.start()])
+
+                j = m.end()
+                content_chars = []
+                escaped = False
+                while j < len(text):
+                    ch = text[j]
+                    if escaped:
+                        content_chars.append(ch)
+                        escaped = False
+                        j += 1
+                        continue
+                    if ch == '\\':
+                        content_chars.append(ch)
+                        escaped = True
+                        j += 1
+                        continue
+                    if ch == '"':
+                        break
+                    content_chars.append(ch)
+                    j += 1
+
+                if j >= len(text):
+                    out.append(text[m.start():])
+                    break
+
+                content = ''.join(content_chars)
+                j += 1
+
+                has_semicolon = j < len(text) and text[j] == ';'
+                if has_semicolon:
+                    j += 1
+
+                updated_content = content.replace(search, replace)
+                if 's:' in updated_content:
+                    updated_content = _repair_serialized_string_tokens(updated_content)
+
+                updated_len = len(updated_content.encode('utf-8'))
+                out.append(f's:{updated_len}:"{updated_content}"')
+                if has_semicolon:
+                    out.append(';')
+                i = j
+
+            return ''.join(out)
+
+        repaired = _repair_serialized_string_tokens(serialized_data)
+        if repaired != serialized_data:
+            return repaired
+
+        return serialized_data
 
     def _perform_replacement(text):
         # Handle nested PHP Serialized Data
